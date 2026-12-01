@@ -6,8 +6,11 @@
       "panel:view:admin", "panel:view:superadmin", "panel:view:organization", "panel:view:tenant",
       "organization:create:global", "organization:update:global", "organization:delete:global", "organization:read:global", "organization:view_panel:global", "organization_user:create:global",
       "tenant:create:global", "tenant:update:global", "tenant:delete:global", "tenant:read:global", "tenant:view_panel:global", "tenant_user:create:global",
-      "plan:create:global", "plan:update:global", "plan:delete:global", "plan:read:global",
-      "user:read:global", "client:read:global", "user:read:me"
+      "user:read:global", "client:read:global", "user:read:me",
+      "billing:plan:create", "billing:plan:read", "billing:plan:update", "billing:plan:delete",
+      "billing:organization_subscription:create", "billing:organization_subscription:read",
+      "billing:customer_subscription:create", "billing:customer_subscription:read",
+      "billing:invoice:create", "billing:invoice:read", "billing:payment:create", "billing:payment:read"
     ]
   },
   {
@@ -17,7 +20,9 @@
       "panel:view:organization", "panel:view:tenant",
       "organization:read:own", "organization:view_panel:global", "organization_user:create:global",
       "tenant:create:global", "tenant:update:global", "tenant:delete:global", "tenant:read:own", "tenant:view_panel:global", "tenant_user:create:global",
-      "plan:read:own",
+      "billing:plan:read",
+      "billing:organization_subscription:create", "billing:organization_subscription:read",
+      "billing:customer_subscription:read",
       "user:create:organization", "user:update:organization", "user:delete:organization", "user:read:organization",
       "user:read:me"
     ]
@@ -29,7 +34,8 @@
       "panel:view:organization", "panel:view:tenant",
       "organization:read:own", "organization:view_panel:global",
       "tenant:create:global", "tenant:update:global", "tenant:read:own", "tenant:view_panel:global",
-      "plan:read:own",
+      "billing:plan:read",
+      "billing:organization_subscription:read", "billing:customer_subscription:read",
       "user:create:organization", "user:read:organization",
       "user:read:me"
     ]
@@ -45,9 +51,8 @@
     "id": 5,
     "role": "TenantAdmin",
     "perms": [
-      "panel:view:tenant",
+      "panel:view:tenant", "billing:plan:read", "billing:customer_subscription:read",
       "tenant:update:global", "tenant:read:own", "tenant_user:create:global",
-      "plan:read:own",
       "user:create:tenant", "user:read:tenant", "user:read:me"
     ]
   },
