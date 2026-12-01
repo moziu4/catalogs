@@ -1,0 +1,8 @@
+[
+  { "value": 1, "label": "Pending" },
+  { "value": 2, "label": "Active" },
+  { "value": 3, "label": "PastDue" },
+  { "value": 4, "label": "GracePeriod" },
+  { "value": 5, "label": "Cancelled" },
+  { "value": 6, "label": "Expired" }
+]

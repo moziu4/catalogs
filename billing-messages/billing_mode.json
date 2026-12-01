@@ -1,0 +1,6 @@
+[
+  { "value": 1, "label": "Free" },
+  { "value": 2, "label": "Organization" },
+  { "value": 3, "label": "Users" },
+  { "value": 4, "label": "Hybrid" }
+]

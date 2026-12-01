@@ -1,0 +1,7 @@
+[
+  { "value": 1, "label": "Draft" },
+  { "value": 2, "label": "Issued" },
+  { "value": 3, "label": "Paid" },
+  { "value": 4, "label": "Overdue" },
+  { "value": 5, "label": "Void" }
+]
